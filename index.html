@@ -362,6 +362,27 @@ svg.arabaciz{position:static;display:block;width:100%;height:auto}.stand:hover s
 #app .secim button[data-yap]{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 6px;background:linear-gradient(#1f3645,#152632)!important;border:1px solid #3d6075!important;color:#fff!important;box-shadow:0 3px 0 #0006}
 #app .secim button[data-yap]>span{font-size:14px;font-weight:700}#app .secim button[data-yap] .yfiyat{color:#ffd45e;font-size:15px;font-weight:800;white-space:nowrap}#app .secim button[data-yap] .ybilgi{color:#c3d6e2;font-size:11px;font-weight:500}
 #app .secim button[data-yap] .yik{font-size:22px;line-height:1}#app .secim button[data-yap]:disabled{opacity:1;background:#121e27!important;border-style:dashed}#app .secim button[data-yap]:disabled .yfiyat{color:#ff8a8a}#app .secim button[data-yap]:disabled>span{color:#8fa4b1}
+.manzara,.egri,.sandik,.halka,.arma,.madalyalar svg,.atolye svg{position:static;left:auto;top:auto;height:auto}
+.manzara{display:block;width:100%;height:auto;border-radius:10px;max-height:220px}.yagmur{animation:yagmur .7s linear infinite}@keyframes yagmur{to{transform:translate(-50px,190px)}}.kar{animation:kar 4s linear infinite}@keyframes kar{50%{transform:translate(14px,90px)}to{transform:translate(-6px,185px)}}.sis{animation:sis 9s ease-in-out infinite alternate}@keyframes sis{to{transform:translateX(70px)}}.nabiz{animation:nabiz 2s ease-in-out infinite alternate;transform-origin:345px 34px}@keyframes nabiz{to{transform:scale(1.15)}}
+.opgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px;align-items:start;margin-bottom:10px}.opgrid .ekkart{margin:0}.opgrid .genis{grid-column:1/-1}
+.rozetler{display:flex;gap:6px;margin-top:6px}.rozetler span{flex:1;text-align:center;background:#1b2d3a;border-radius:8px;padding:4px;font-size:12px}
+.depoc{position:relative;height:24px;border-radius:12px;background:#0b161e;border:2px solid #3d6075;overflow:hidden;margin:6px 0}.depoc>div{height:100%;background:linear-gradient(90deg,#c97a12,#ffd84a);transition:width .1s}.depoc span{position:absolute;inset:0;display:grid;place-items:center;font-size:12px;font-weight:700;color:#fff;text-shadow:0 1px 3px #000}.depoc.pay{height:12px}.depoc.pay>div{background:#26c281}
+.egri{width:100%;height:44px}.iyi{color:#26c281}.kotu{color:#ff8a8a}.akiyor{stroke:#f5b81f;stroke-dasharray:8 6;animation:serit2 .3s linear infinite}
+#online .basili{padding:18px;font-size:17px;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}#online .basili:active{transform:scale(.97)}
+.atolye{background:repeating-linear-gradient(90deg,#26333f 0 38px,#202b36 38px 40px);border-bottom:10px solid #4a545f;border-radius:10px;text-align:center}.atolye img,.atolye svg{display:block;margin:0 auto;width:100%;max-height:170px;object-fit:contain}
+.parcalar{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:8px;text-align:center}#online .ekkart .parcalar button{margin:0;background:#1b2d3a;color:#eef4f7;padding:6px 2px;min-width:0}#online .ekkart .parcalar button.sec{outline:3px solid var(--gold)}.parcalar i{display:block;font-style:normal;font-size:24px}.parcalar span{display:block;font-size:11px}.parcalar u,.bar u{display:block;height:7px;border-radius:4px;background:#0b161e;overflow:hidden;text-decoration:none}.parcalar s,.bar s{display:block;height:100%;text-decoration:none}
+.olcek{position:relative;height:30px;margin:12px 0 4px;border-radius:8px;background:#b8403a;overflow:hidden}.olcek em{position:absolute;left:28%;width:44%;top:0;bottom:0;background:#e0a21b}.olcek strong{position:absolute;left:42%;width:16%;top:0;bottom:0;background:#26c281}.olcek b{position:absolute;top:0;bottom:0;width:5px;margin-left:-2px;background:#fff;box-shadow:0 0 6px #000}
+.buyuk{font-size:28px;font-weight:800;color:#ffd84a;text-align:center;margin:8px 0 2px}.masa{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;text-align:center;margin-top:8px}.masa>div{background:#1b2d3a;border-radius:10px;padding:6px 2px;min-width:0;font-size:11px}.masa i{display:block;font-style:normal;font-size:24px}.masa span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.masa b{display:block;font-size:11px}.masa .acik{animation:cevir .4s}.masa .kazanan{background:#1f5a40;outline:2px solid #26c281}@keyframes cevir{from{transform:rotateY(90deg)}}
+.yol{position:relative;height:30px;margin:8px 0;border-bottom:4px dashed #6b7885;font-size:22px}.yol div{position:absolute;bottom:2px;transform:scaleX(-1)}.yol span{position:absolute;right:0;bottom:2px}
+.bar{display:grid;grid-template-columns:minmax(90px,1.2fr) 2fr auto;gap:8px;align-items:center;font-size:12px;padding:3px 0}.bar span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.bar u{height:12px}
+.sandikkart{display:flex;gap:12px;align-items:center}.sandikkart>div{flex:1;min-width:0}.sandik{width:110px;flex:none}.sandik.bekliyor{animation:salla 1.4s ease-in-out infinite;transform-origin:50% 90%}@keyframes salla{0%,60%,100%{transform:rotate(0)}68%{transform:rotate(-7deg)}76%{transform:rotate(7deg)}84%{transform:rotate(-4deg)}}
+.gorevk{display:flex;gap:10px;align-items:center}.gorevk>span{flex:1;min-width:0}.halka{width:48px;height:48px;flex:none}#app .ekkart.gorevk button{width:52px;flex:none;margin:0}
+.bolum{color:var(--gold);margin:4px 0 8px}.madalyalar{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}#app .madalyalar button{display:flex;flex-direction:column;align-items:center;background:#14222d;border:1px solid var(--line);color:#eef4f7;padding:8px 4px;opacity:1;box-shadow:none;border-radius:12px}.madalyalar svg{width:54px}.madalyalar span{font-size:11px;font-weight:700}.madalyalar small{font-size:10px;color:#9fb6c4}#app .madalyalar .kilitli svg{filter:grayscale(1);opacity:.55}#app .madalyalar .hazir{border-color:var(--gold);animation:parla 1s ease-in-out infinite alternate}@keyframes parla{to{box-shadow:0 0 14px #f5b81f}}
+.kursu{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;align-items:end;text-align:center;flex:none}.kursu i{font-style:normal;font-size:30px;display:block}.kursu span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:700;font-size:13px}.kursu b{display:block;color:#26c281;font-size:12px}.kursu div div{background:linear-gradient(#2f7fd1,#1b3d5c);border-radius:8px 8px 0 0;font-size:24px;font-weight:800;height:44px;line-height:44px}.kursu .k1 div{height:72px;line-height:72px;background:linear-gradient(#f5b81f,#8a6410)}.kursu .k3 div{height:30px;line-height:30px}
+.ikili{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}#online.oyun #onliste{overflow-y:auto}#online.oyun .atolye img{max-height:200px}#online.oyun .masa{grid-template-columns:1fr 1fr}
+@media(orientation:portrait){#online.oyun{width:calc(100dvh - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));height:100vw!important;top:0!important;transform-origin:0 0;transform:translateX(100vw) rotate(90deg)}.sacil{left:30%;top:50%;transform:rotate(90deg)}}
+.arma{width:74px;display:block;margin:0 auto}.orta{text-align:center}
+.sacil{position:fixed;left:50%;top:70%;z-index:50;pointer-events:none}.sacil i{position:absolute;font-style:normal;font-size:22px;animation:sacil 1.3s cubic-bezier(.2,.8,.4,1) both}@keyframes sacil{70%{opacity:1;transform:translate(var(--x),var(--y))}to{opacity:0;transform:translate(var(--x),calc(var(--y) + 18vh))}}
 .ekkart{background:#14222d;border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin:0 0 10px;color:#eef4f7}.ekkart h3{margin:0 0 6px;font-size:15px;color:var(--gold)}.ekkart small{display:block;color:#9fb6c4;margin:4px 0}.ekkart progress{width:100%}
 #app .ekkart button,#online .ekkart button,#haftaodul,#bayril{display:block;width:100%;margin-top:6px;background:var(--gold);color:#1b1a10;font-weight:700;border-radius:10px;padding:8px;border:0}#app .ekkart button:disabled{background:#1b2d3a;color:#8fa4b1}
 .gorevsatir{display:flex;gap:10px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line)}.gorevsatir>span{flex:1;min-width:0}#app .ekkart .gorevsatir button{width:56px;margin:0;flex:none}
@@ -1061,7 +1082,7 @@ async function onYenile(ilk){
 }
 if(s.sinirsiz||s.eski!==undefined)s.hile=1;
 /* ---- gorevler, odul, basarim, operasyon, ses, ogretici, yedek, birlik ---- */
-function ek(){const e=s.ek=s.ek||{};e.yakit=e.yakit||45;e.yipr=e.yipr||0;e.pay=e.pay??30;e.hava=e.hava||0;e.al=e.al||{};e.ses=e.ses??1;e.muzik=e.muzik??0;return e}
+function ek(){const e=s.ek=s.ek||{};e.yakit=e.yakit||45;e.yipr=e.yipr||0;e.pay=e.pay??30;e.hava=e.hava||0;e.al=e.al||{};e.depo=e.depo??60;if(!e.yakitGecmis){e.yakitGecmis=Array.from({length:10},(_,k)=>e.yakit+Math.sin(k*1.7)*2.5*(9-k)/9)}e.parca=e.parca||{lastik:e.yipr,yag:e.yipr,fren:e.yipr,motor:e.yipr};e.ses=e.ses??1;e.muzik=e.muzik??0;return e}
 const bugun=()=>new Date().toLocaleDateString('sv');
 const haftaKodu=()=>{const d=new Date();d.setUTCHours(0,0,0,0);d.setUTCDate(d.getUTCDate()-(d.getUTCDay()+6)%7);return d.toISOString().slice(0,10)};
 const HAVA=[['☀️','Açık hava',0,1],['🌧️','Yağmurlu',.03,1],['❄️','Kar yağışı',.08,1.12],['🌫️','Sisli',.05,1.05],['🚦','Yoğun trafik',.01,.92],['🚧','Yol çalışması',.02,.95]];
@@ -1078,57 +1099,123 @@ const toplamBirim=()=>(s.mulk||[]).reduce((a,m)=>a+(m.kirada||0)+(m.satilan||0),
 const toplamYat=()=>(s.yat||[]).reduce((a,b)=>a+(b||0),0);
 const GOREV=[['teslim','3 sefer teslim et',3,()=>s.teslim||0,150000,1],['yat','1 yatırım yükselt',1,toplamYat,100000,1],['birim','2 daire kirala veya sat',2,toplamBirim,200000,2]];
 function gorevHazirla(){const e=ek();if(e.gun!==bugun()){e.gun=bugun();e.baz={};GOREV.forEach(g=>e.baz[g[0]]=g[3]());e.alinan={}}}
-const odulVer=(para,elmas)=>{s.kasa+=para;s.elmas=(s.elmas??3)+elmas;ses('odul');say(`Ödül: +${tl(para)}${elmas?' ve '+elmas+' elmas':''}`)};
+const odulVer=(para,elmas)=>{s.kasa+=para;s.elmas=(s.elmas??3)+elmas;ses('odul');paraSacil();say(`Ödül: +${tl(para)}${elmas?' ve '+elmas+' elmas':''}`)};
 const seri=()=>{const e=ek(),dun=new Date(Date.now()-864e5).toLocaleDateString('sv');return e.giris===bugun()?e.seri:e.giris===dun?(e.seri%7)+1:1};
 function girisAl(){const e=ek();if(e.giris===bugun())return;const n=seri();e.giris=bugun();e.seri=n;odulVer(50000*n,n===7?5:0)}
 const BASARIM=[['ilk','🚚 İlk teslimat',()=>(s.teslim||0)>=1,50000,1],['yuz','💯 100 sefer',()=>(s.teslim||0)>=100,1000000,10],['il10','🗺️ 10 il aç',()=>s.acik.length>=10,500000,5],['il40','🌍 40 il aç',()=>s.acik.length>=40,3000000,15],['villa','🏡 İlk villa',()=>(s.mulk||[]).some(m=>m.tip==='villa'&&m.durum==='ev'),250000,3],['avm','🛍️ İlk AVM',()=>(s.mulk||[]).some(m=>m.tip==='avm'&&m.durum==='ev'),1000000,8],['yat5','📈 Toplam 10 yatırım seviyesi',()=>toplamYat()>=10,300000,3],['zengin','💰 100 milyon kasa',()=>s.kasa>=1e8&&!s.hile,2000000,10]];
 const bekleyen=()=>{gorevHazirla();const e=ek();return(e.giris!==bugun()?1:0)+GOREV.filter(g=>!e.alinan[g[0]]&&g[3]()-e.baz[g[0]]>=g[2]).length+BASARIM.filter(b=>!e.al[b[0]]&&b[2]()).length};
 const satirEk=(a,b)=>`<div class="esatir"><span>${a}</span><b>${b}</b></div>`;
+// ---- operasyon: hava, yakit, bakim, ihale, rakip ----
+const RAKIP=[['Anadolu Ekspres',52e5,.010],['Boğaz Lojistik',14e6,.007],['Toros Taşımacılık',45e6,.005]];
+const rakipServet=r=>Math.round(r[1]*(1+r[2])**Math.min(400,s.gun));
+function yeniIhale(){const n=3+Math.floor(Math.random()*5);return{n,sure:n+4,odul:n*(180000+Math.floor(Math.random()*8)*20000),kabul:0}}
+// ---- gorsel parcalar ----
+function paraSacil(){if(document.hidden)return;const d=document.createElement('div');d.className='sacil';for(let i=0;i<18;i++){const c=document.createElement('i');c.textContent=i%4?'🪙':'✨';c.style.setProperty('--x',(Math.random()*2-1)*42+'vw');c.style.setProperty('--y',-(15+Math.random()*45)+'vh');c.style.animationDelay=Math.random()*.18+'s';d.append(c)}document.body.append(d);setTimeout(()=>d.remove(),1700)}
+const teker=(x,y,r=11)=>`<g transform="translate(${x} ${y})"><g class="teker"><circle r="${r}" fill="#0c0e14"/><circle r="${r*.45}" fill="#aab3c2"/><path d="M${-r*.45} 0h${r*.9}M0 ${-r*.45}v${r*.9}" stroke="#454c5e" stroke-width="2"/></g></g>`;
+const tirCiz=(x,y,renk='#f5b81f')=>`<g transform="translate(${x} ${y})"><g class="sallan"><rect x="0" y="0" width="112" height="46" rx="4" fill="#eef1f5"/><rect x="0" y="32" width="112" height="6" fill="${renk}"/><path d="M118 52V16q0-6 6-6h18q5 0 8 5l9 16q6 2 6 9v12z" fill="${renk}"/><path d="M133 15h9l9 17h-18z" fill="#8fd3ff"/><rect x="0" y="46" width="160" height="6" fill="#232836"/></g>${teker(20,56)}${teker(44,56)}${teker(100,56)}${teker(146,56)}</g>`;
+function havaSahne(i){
+ const gok=[['#4fa8ef','#cbeaff'],['#3b4a5c','#8695a5'],['#8fa6bd','#e9f1f8'],['#9aa6ae','#d4dbdf'],['#5d93cf','#f3d9b0'],['#6aa6da','#e6e9d0']][i];
+ let ek='';const p=(n,f)=>Array.from({length:n},(_,k)=>f(k)).join('');
+ if(i===0)ek='<circle class="nabiz" cx="345" cy="34" r="20" fill="#ffd84a"/>';
+ if(i===1)ek=p(46,k=>`<line class="yagmur" style="animation-delay:-${(k*.137)%1}s" x1="${(k*53)%420}" y1="-20" x2="${(k*53)%420-6}" y2="-6" stroke="#bfe0ff" stroke-width="1.6"/>`);
+ if(i===2)ek=p(48,k=>`<circle class="kar" style="animation-delay:-${(k*.61)%4}s" cx="${(k*71)%400}" cy="-8" r="${1.5+k%3}" fill="#fff"/>`);
+ if(i===3)ek=p(4,k=>`<ellipse class="sis" style="animation-delay:-${k*2}s" cx="${k*120}" cy="${70+k*22}" rx="130" ry="17" fill="#fff" opacity=".55"/>`);
+ const arac=(x,y,c)=>`<g transform="translate(${x} ${y})"><path d="M0 16q0-7 8-8l8-8h18l9 8q9 1 9 8v5H0z" fill="${c}"/>${teker(12,22,6)}${teker(40,22,6)}</g>`;
+ if(i===4)ek=arac(245,112,'#e8483f')+arac(305,112,'#2f7fd1')+arac(360,112,'#8a3f9e');
+ if(i===5)ek=[260,295,330].map(x=>`<path d="M${x} 140l8-24 8 24z" fill="#ff7a1a"/><path d="M${x+4} 128h8" stroke="#fff" stroke-width="3"/>`).join('')+'<rect x="350" y="102" width="44" height="22" rx="3" fill="#ffd21b"/><text x="372" y="118" text-anchor="middle" font-size="13">🚧</text>';
+ return`<svg class="manzara" viewBox="0 0 400 170" role="img" aria-label="${HAVA[i][1]}"><defs><linearGradient id="gk${i}" x1="0" y1="0" x2="0" y2="1"><stop stop-color="${gok[0]}"/><stop offset="1" stop-color="${gok[1]}"/></linearGradient></defs><rect width="400" height="170" fill="url(#gk${i})"/><path d="M0 112q60-48 130-14t120-18q80-26 150 24v66H0z" fill="${i===2?'#eef5fb':'#5f9a57'}"/><rect y="118" width="400" height="52" fill="#3b424c"/><path class="serit2" d="M0 146h400" stroke="#ffe08a" stroke-width="3" stroke-dasharray="30 32"/>${tirCiz(60,74)}${ek}</svg>`;
+}
+const egri=(v,renk)=>{const a=Math.min(...v),b=Math.max(...v),y=x=>44-(b>a?(x-a)/(b-a):.5)*36;return`<svg class="egri" viewBox="0 0 200 50" preserveAspectRatio="none"><polyline fill="none" stroke="${renk}" stroke-width="2.5" points="${v.map((x,i)=>`${i*200/Math.max(1,v.length-1)},${y(x)}`).join(' ')}"/></svg>`};
+// ---- benzinlik: basili tut, depo dolsun ----
+const LITRE=()=>Math.round(ek().yakit*30);
+function benzinlik(){
+ const e=ek(),g=e.yakitGecmis||[e.yakit],ort=g.reduce((a,b)=>a+b,0)/g.length;
+ const d=katman('⛽ Benzinlik',`<div class="ekkart ikili"><div><svg class="manzara" viewBox="0 0 400 170"><rect width="400" height="170" fill="#1d3a52"/><rect y="130" width="400" height="40" fill="#3b424c"/><rect x="250" y="14" width="140" height="20" rx="4" fill="#e8483f"/><text x="320" y="29" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">AKARYAKIT</text><path d="M262 34v96M378 34v96" stroke="#cfd6de" stroke-width="6"/><rect x="296" y="62" width="46" height="68" rx="5" fill="#f2f4f7"/><rect x="303" y="70" width="32" height="18" fill="#12222e"/><text id="pmp" x="319" y="84" text-anchor="middle" fill="#6dff9e" font-size="11"></text><path id="hortum" d="M296 100q-40 50-90 6" fill="none" stroke="#111" stroke-width="5"/>${tirCiz(46,70)}</svg></div><div>
+ <div class="depoc"><div id="depod"></div><span id="depoy"></span></div>
+ <div class="esatir"><span>Litre fiyatı</span><b class="${e.yakit<=ort?'iyi':'kotu'}">${e.yakit.toFixed(2)} ₺ ${e.yakit<=ort?'▼ ucuz':'▲ pahalı'}</b></div>${egri(g,'#f5b81f')}<div class="esatir"><span>Bu dolum</span><b id="tutar">0 ₺</b></div>
+ <button id="pompa" class="basili">⛽ Basılı tut ve doldur</button><small>Her sefer 8 birim yakar. Depo boşsa yolda pahalıya alınır. Fiyat düşükken doldur.</small></div></div>`);
+ let t=null,tutar=0;
+ const goster=()=>{$('depod').style.width=e.depo+'%';$('depoy').textContent='Depo '+Math.round(e.depo)+' / 100';$('tutar').textContent=tl(tutar);$('pmp').textContent=Math.round(e.depo)+'%'};
+ const dur=()=>{if(!t)return;clearInterval(t);t=null;$('hortum')?.classList.remove('akiyor');kaydet();ciz()};
+ const basla=ev=>{ev.preventDefault();if(t)return;$('hortum').classList.add('akiyor');t=setInterval(()=>{if(!d.isConnected)return dur();const f=LITRE();if(e.depo>=100||s.kasa<f)return dur();const n=Math.min(1,100-e.depo);e.depo+=n;s.kasa-=Math.round(f*n);tutar+=Math.round(f*n);nota(180+e.depo*5,.05,'sine',ek().ses?.04:.0001);goster()},70)};
+ const b=$('pompa');b.onpointerdown=basla;b.onpointerup=b.onpointerleave=b.onpointercancel=dur;b.oncontextmenu=ev=>ev.preventDefault();b.onkeydown=ev=>{if(ev.key===' '||ev.key==='Enter')basla(ev)};b.onkeyup=dur;goster();
+}
+// ---- tamir atolyesi: ibreyi yesilde durdur ----
+const PARCA={lastik:['🛞','Lastik'],yag:['🛢️','Motor yağı'],fren:['🛑','Fren'],motor:['⚙️','Motor']};
+const yiprOrt=()=>{const p=ek().parca;return Object.values(p).reduce((a,b)=>a+b,0)/4};
+const parcaUcret=k=>Math.round(s.tir*ek().parca[k]*40);
+function atolye(secili){
+ onlineKapat();const e=ek(),img=G('tir:std');
+ const renk=v=>v>70?'#ff6b5e':v>40?'#f5b81f':'#26c281';
+ const d=katman('🔧 Tamir atölyesi',`<div class="ekkart ikili"><div class="atolye">${img?`<img src="${img}" alt="Atölyedeki tır">`:`<svg viewBox="-5 -5 180 80">${tirCiz(0,0)}</svg>`}</div>
+ <div><div class="parcalar">${Object.entries(PARCA).map(([k,v])=>`<button data-parca="${k}" class="${secili===k?'sec':''}" ${e.parca[k]<1?'disabled':''}><i>${v[0]}</i><span>${v[1]}</span><u><s style="width:${100-e.parca[k]}%;background:${renk(e.parca[k])}"></s></u><small>${e.parca[k]<1?'Sağlam':'Sağlık %'+Math.round(100-e.parca[k])}</small></button>`).join('')}</div>
+ ${secili?`<div class="olcek"><em></em><strong></strong><b id="ibre"></b></div><button id="durdur">DURDUR · ${tl(parcaUcret(secili))}</button><small>İbre yeşildeyken durdur: kusursuz onarım. Sarıda iyi, kırmızıda yarım kalır.</small>`:'<p>Onarmak istediğin parçaya dokun.</p>'}<p id="sonuc"></p></div></div>`);
+ d.querySelectorAll('[data-parca]').forEach(b=>b.onclick=()=>atolye(b.dataset.parca));
+ if(!secili)return;
+ let x=0,bas=performance.now(),bitti=false;const hiz=850+Math.random()*350;
+ const don=t=>{if(bitti||!d.isConnected)return;const f=((t-bas)/hiz)%2;x=(f>1?2-f:f)*100;$('ibre').style.left=x+'%';requestAnimationFrame(don)};requestAnimationFrame(don);
+ $('durdur').onclick=()=>{if(bitti)return;const u=parcaUcret(secili);if(s.kasa<u){$('sonuc').textContent='Paran yetmiyor.';return}bitti=true;const u2=Math.abs(x-50),k=u2<=8?1:u2<=22?.7:.4;s.kasa-=u;e.parca[secili]*=1-k;if(e.parca[secili]<1)e.parca[secili]=0;e.yipr=yiprOrt();
+  $('sonuc').textContent=k===1?'🌟 Kusursuz onarım!':k===.7?'👍 İyi iş.':'😕 Yarım kaldı.';ses(k===1?'odul':'para');if(k===1)paraSacil();kaydet();ciz();setTimeout(()=>{if(d.isConnected)atolye()},1100)};
+}
+// ---- ihale: rakiplere karsi teklif ----
+function ihaleSalonu(){
+ const e=ek(),i=e.ihale;if(i.kabul||i.kayip)return;
+ const taban=i.odul;let teklif=100;
+ const d=katman('🔨 İhale salonu',`<div class="ekkart ikili"><div><h3>📦 ${i.n} seferlik taşıma işi</h3><div class="esatir"><span>Süre (oyun günü)</span><b>${i.sure}</b></div><div class="esatir"><span>Tahmini bedel</span><b>${tl(taban)}</b></div><p class="buyuk" id="tk">${tl(taban)}</p><input id="kay" type="range" min="70" max="135" value="100" aria-label="Teklifin"><small>En düşük teklif kazanır. Ne kadar kırarsan kazanma şansın artar ama kârın azalır.</small></div>
+ <div><div class="masa">${[[temiz(s.ad||'Sen'),'🚚'],...RAKIP.map(r=>[r[0],'🏢'])].map((r,k)=>`<div id="m${k}"><i>${r[1]}</i><span>${onTemiz(r[0])}</span><b>…</b></div>`).join('')}</div><button id="ver">Teklifimi ver</button></div></div>`);
+ $('kay').oninput=ev=>{teklif=+ev.target.value;$('tk').textContent=tl(Math.round(taban*teklif/100))};
+ $('ver').onclick=()=>{$('ver').disabled=true;$('kay').disabled=true;const t=[teklif,...RAKIP.map(()=>82+Math.random()*48)],min=Math.min(...t),kazan=teklif<=min;
+  if(kazan)Object.assign(i,{kabul:1,baz:s.teslim||0,kalan:i.sure,odul:Math.round(taban*teklif/100)});else i.kayip=1;kaydet();
+  [1,2,3,0].forEach((k,n)=>setTimeout(()=>{const m=d.querySelector('#m'+k);if(!m)return;m.querySelector('b').textContent=tl(Math.round(taban*t[k]/100));m.classList.add('acik');nota(420+n*90,.12,'square',ek().ses?.05:.0001)},500+n*650));
+  setTimeout(()=>{if(!d.isConnected)return;d.querySelector('#m'+t.indexOf(min)).classList.add('kazanan');$('ver').textContent=kazan?'🎉 İhale senin!':'İhaleyi kaçırdın. Yarın yenisi açılır.';ses(kazan?'odul':'korna');if(kazan)paraSacil();ciz()},3200)};
+}
+function operasyonSayfa(p){
+ const e=ek();e.ihale=e.ihale||yeniIhale();const h=HAVA[e.hava],i=e.ihale,v=i.kabul?Math.min(i.n,(s.teslim||0)-i.baz):0;
+ const firmalar=[...RAKIP.map((r,k)=>[r[0],rakipServet(r),['#e8483f','#2f7fd1','#8a3f9e'][k]]),[s.ad||'Sen',s.kasa,'#f5b81f',1]].sort((a,b)=>b[1]-a[1]),enb=Math.max(...firmalar.map(f=>f[1]),1);
+ p.innerHTML=`<h2>Operasyon merkezi<button id="kapat" aria-label="Kapat">✕</button></h2><div class="opgrid">
+ <div class="ekkart"><h3>${h[0]} ${h[1]}</h3>${havaSahne(e.hava)}<div class="rozetler"><span>Kaza riski +%${Math.round(h[2]*100)}</span><span>Kazanç %${Math.round(h[3]*100)}</span></div></div>
+ <div class="ekkart"><h3>⛽ Yakıt deposu</h3><div class="depoc"><div style="width:${e.depo}%"></div><span>Depo ${Math.round(e.depo)} / 100</span></div>${satirEk('Litre fiyatı',e.yakit.toFixed(2)+' ₺')}${egri(e.yakitGecmis||[e.yakit,e.yakit],'#f5b81f')}<button id="benzin">Benzinliğe git</button></div>
+ <div class="ekkart"><h3>🔧 Filo sağlığı</h3><div class="parcalar">${Object.entries(PARCA).map(([k,q])=>`<div><i>${q[0]}</i><u><s style="width:${100-e.parca[k]}%;background:${e.parca[k]>70?'#ff6b5e':e.parca[k]>40?'#f5b81f':'#26c281'}"></s></u><small>%${Math.round(100-e.parca[k])}</small></div>`).join('')}</div><button id="bakim">Atölyeye gir</button></div>
+ <div class="ekkart"><h3>📑 İhale</h3>${satirEk('İş',i.n+' sefer')}${satirEk('Bedel',tl(i.odul))}${i.kabul?`${satirEk('Kalan gün',i.kalan)}<div class="yol"><div style="left:${v/i.n*88}%">🚚</div><span>🏁</span></div><small>${v} / ${i.n} sefer tamam</small>`:i.kayip?'<small>İhaleyi rakip aldı. Yeni ihale yarın (oyun günü).</small>':'<button id="ihaleal">İhale salonuna gir</button>'}</div>
+ <div class="ekkart genis"><h3>🏁 Pazar yarışı</h3>${firmalar.map((f,k)=>`<div class="bar"><span>${k+1}. ${onTemiz(temiz(f[0]))}${f[3]?' (sen)':''}</span><u><s style="width:${Math.max(3,f[1]/enb*100)}%;background:${f[2]}"></s></u><b>${tl(f[1])}</b></div>`).join('')}${satirEk('Pazar payın','%'+Math.round(e.pay))}<div class="depoc pay"><div style="width:${e.pay/.8}%"></div></div><button id="reklam" ${s.kasa>=250000&&e.pay<80?'':'disabled'}>📢 Reklam kampanyası: 250.000 ₺</button></div></div>`;
+ $('kapat').onclick=()=>git('ana');$('benzin').onclick=benzinlik;$('bakim').onclick=()=>atolye();
+ $('reklam').onclick=()=>{al(250000,()=>{e.pay=Math.min(80,e.pay+8);say('Reklam yayında');paraSacil()});ciz();kaydet()};
+ const ib=$('ihaleal');if(ib)ib.onclick=ihaleSalonu;
+}
+// ---- gorevler: sandik, gorev kartlari, madalyalar ----
+const sandik=acik=>`<svg class="sandik ${acik?'':'bekliyor'}" viewBox="0 0 120 100" aria-hidden="true">${acik?'<ellipse cx="60" cy="42" rx="44" ry="18" fill="#ffe27a" opacity=".55"/><path d="M14 30q46-44 92 0l-8 6q-38-24-76 0z" fill="#8a4f24" stroke="#f5b81f" stroke-width="4"/><text x="60" y="48" text-anchor="middle" font-size="26">🪙💎🪙</text>':'<path d="M16 46q0-30 44-30t44 30z" fill="#a5602c" stroke="#f5b81f" stroke-width="4"/>'}<rect x="16" y="46" width="88" height="44" rx="6" fill="#8a4f24" stroke="#f5b81f" stroke-width="4"/><path d="M38 46v44M82 46v44" stroke="#f5b81f" stroke-width="5"/><rect x="52" y="42" width="16" height="18" rx="3" fill="#ffd84a"/></svg>`;
+const halka=(o,simge)=>`<svg class="halka" viewBox="0 0 44 44"><circle cx="22" cy="22" r="19" fill="none" stroke="#2d4556" stroke-width="5"/><circle cx="22" cy="22" r="19" fill="none" stroke="${o>=1?'#26c281':'#f5b81f'}" stroke-width="5" stroke-dasharray="${o*119.4} 120" transform="rotate(-90 22 22)"/><text x="22" y="28" text-anchor="middle" font-size="17">${simge}</text></svg>`;
 function gorevSayfa(p){
  gorevHazirla();const e=ek(),n=seri(),alindi=e.giris===bugun();
  p.innerHTML=`<h2>Görevler ve ödüller<button id="kapat" aria-label="Kapat">✕</button></h2>
- <div class="ekkart"><h3>🎁 Günlük giriş ödülü</h3><div class="seri">${[1,2,3,4,5,6,7].map(i=>`<span class="${i<n||(alindi&&i===n)?'tamam':i===n?'sirada':''}">${i}. gün<small>${i*50}B${i===7?' +💎5':''}</small></span>`).join('')}</div><button id="girisal" ${alindi?'disabled':''}>${alindi?'Yarın tekrar gel':'Ödülü al'}</button></div>
- <div class="ekkart"><h3>📋 Bugünün görevleri</h3>${GOREV.map(g=>{const v=Math.max(0,Math.min(g[2],g[3]()-e.baz[g[0]])),ok=v>=g[2],al=e.alinan[g[0]];return`<div class="gorevsatir"><span>${g[1]}<small>${v}/${g[2]} · ${tl(g[4])} + 💎${g[5]}</small><progress max="${g[2]}" value="${v}"></progress></span><button data-gorev="${g[0]}" ${ok&&!al?'':'disabled'}>${al?'✓':'Al'}</button></div>`}).join('')}</div>
- <div class="ekkart"><h3>🏅 Başarımlar</h3>${BASARIM.map(b=>{const al=e.al[b[0]];return`<div class="gorevsatir"><span>${b[1]}<small>${tl(b[3])} + 💎${b[4]}</small></span><button data-bas="${b[0]}" ${!al&&b[2]()?'':'disabled'}>${al?'✓':'Al'}</button></div>`}).join('')}</div>`;
+ <div class="ekkart sandikkart">${sandik(alindi)}<div><h3>Günlük sandık · ${n}. gün</h3><div class="seri">${[1,2,3,4,5,6,7].map(i=>`<span class="${i<n||(alindi&&i===n)?'tamam':i===n?'sirada':''}">${i===7?'💎':'🪙'}<small>${i*50}B</small></span>`).join('')}</div><button id="girisal" ${alindi?'disabled':''}>${alindi?'Yarın tekrar gel':'Sandığı aç'}</button></div></div>
+ <div class="opgrid">${GOREV.map((g,k)=>{const v=Math.max(0,Math.min(g[2],g[3]()-e.baz[g[0]])),al=e.alinan[g[0]];return`<div class="ekkart gorevk">${halka(v/g[2],['🚚','📈','🏠'][k])}<span><b>${g[1]}</b><small>${v}/${g[2]} · 🪙 ${tl(g[4])} · 💎${g[5]}</small></span><button data-gorev="${g[0]}" ${v>=g[2]&&!al?'':'disabled'}>${al?'✓':'Al'}</button></div>`}).join('')}</div>
+ <h3 class="bolum">🏅 Madalyalar (${Object.keys(e.al).length}/${BASARIM.length})</h3><div class="madalyalar">${BASARIM.map(b=>{const al=e.al[b[0]],hazirMi=!al&&b[2](),k=b[1].indexOf(' ');return`<button data-bas="${b[0]}" class="${al?'alindi':hazirMi?'hazir':'kilitli'}" ${hazirMi?'':'disabled'}><svg viewBox="0 0 60 70"><path d="M18 42l-8 26 11-6 6 8 6-24M42 42l8 26-11-6-6 8-6-24" fill="#d8434f"/><circle cx="30" cy="28" r="26" fill="${al?'#f5b81f':hazirMi?'#ffe27a':'#55636f'}"/><circle cx="30" cy="28" r="19" fill="${al?'#ffd84a':'#1b2d3a'}"/><text x="30" y="36" text-anchor="middle" font-size="22">${b[1].slice(0,k)}</text></svg><span>${b[1].slice(k+1)}</span><small>${al?'Kazanıldı':hazirMi?'Almak için dokun':'💎'+b[4]}</small></button>`}).join('')}</div>`;
  $('kapat').onclick=()=>git('ana');$('girisal').onclick=()=>{girisAl();ciz();kaydet()};
  p.querySelectorAll('[data-gorev]').forEach(b=>b.onclick=()=>{const g=GOREV.find(x=>x[0]===b.dataset.gorev);if(e.alinan[g[0]])return;e.alinan[g[0]]=1;odulVer(g[4],g[5]);ciz();kaydet()});
  p.querySelectorAll('[data-bas]').forEach(b=>b.onclick=()=>{const g=BASARIM.find(x=>x[0]===b.dataset.bas);if(e.al[g[0]])return;e.al[g[0]]=1;odulVer(g[3],g[4]);ciz();kaydet()});
 }
-// ---- operasyon: hava, yakit, bakim, ihale, rakip ----
-const RAKIP=[['Anadolu Ekspres',52e5,.010],['Boğaz Lojistik',14e6,.007],['Toros Taşımacılık',45e6,.005]];
-const rakipServet=r=>Math.round(r[1]*(1+r[2])**Math.min(400,s.gun));
-const bakimUcreti=()=>Math.round(s.tir*ek().yipr*150);
-function yeniIhale(){const n=3+Math.floor(Math.random()*5);return{n,sure:n+4,odul:n*(180000+Math.floor(Math.random()*8)*20000),kabul:0}}
-function operasyonSayfa(p){
- const e=ek();e.ihale=e.ihale||yeniIhale();const h=HAVA[e.hava],i=e.ihale,v=i.kabul?Math.min(i.n,(s.teslim||0)-i.baz):0;
- p.innerHTML=`<h2>Operasyon<button id="kapat" aria-label="Kapat">✕</button></h2>
- <div class="ekkart"><h3>${h[0]} Yol durumu: ${h[1]}</h3>${satirEk('Kaza riski','+%'+Math.round(h[2]*100))}${satirEk('Sefer kazancı','%'+Math.round(h[3]*100))}<small>Her oyun günü değişir.</small></div>
- <div class="ekkart"><h3>⛽ Yakıt ve bakım</h3>${satirEk('Akaryakıt (litre)',e.yakit.toFixed(2)+' ₺')}${satirEk('Sefer kazancından yakıt payı','%'+Math.round(e.yakit/45*10))}${satirEk('Tır yıpranması','%'+Math.round(e.yipr))}<progress max="100" value="${e.yipr}"></progress><small>Yıpranma %70'i geçerse kazanç %15 düşer, kaza riski artar.</small><button id="bakim" ${e.yipr>=1&&s.kasa>=bakimUcreti()?'':'disabled'}>Bakım yap: ${tl(bakimUcreti())}</button></div>
- <div class="ekkart"><h3>📑 Büyük ihale</h3>${satirEk('İstenen sefer',i.n)}${satirEk('Süre (oyun günü)',i.kabul?i.kalan:i.sure)}${satirEk('Ödül',tl(i.odul))}${i.kabul?`${satirEk('İlerleme',v+' / '+i.n)}<progress max="${i.n}" value="${v}"></progress>`:'<button id="ihaleal">İhaleyi kabul et</button>'}</div>
- <div class="ekkart"><h3>🏁 Rakip firmalar</h3>${[...RAKIP.map(r=>[r[0],rakipServet(r),0]),[s.ad||'Sen',s.kasa,1]].sort((a,b)=>b[1]-a[1]).map((r,k)=>satirEk(`${k+1}. ${temiz(r[0])}${r[2]?' (sen)':''}`,tl(r[1]))).join('')}${satirEk('Pazar payın','%'+Math.round(e.pay))}<progress max="80" value="${e.pay}"></progress><small>Teslimat payını artırır, zamanla azalır. Yüksek pay sefer kazancını yükseltir.</small><button id="reklam" ${s.kasa>=250000&&e.pay<80?'':'disabled'}>Reklam ver (+8 pay): 250.000 ₺</button></div>`;
- $('kapat').onclick=()=>git('ana');
- $('bakim').onclick=()=>{al(bakimUcreti(),()=>{e.yipr=0;say('Tırlar bakımdan çıktı')});ciz();kaydet()};
- $('reklam').onclick=()=>{al(250000,()=>{e.pay=Math.min(80,e.pay+8);say('Reklam yayında')});ciz();kaydet()};
- const ib=$('ihaleal');if(ib)ib.onclick=()=>{Object.assign(i,{kabul:1,baz:s.teslim||0,kalan:i.sure});say('İhale alındı');ciz();kaydet()};
-}
+const kursu=v=>`<div class="kursu">${[1,0,2].map(k=>{const o=v[k];return`<div class="k${k+1}"><i>${['🥇','🥈','🥉'][k]}</i><span>${o?onTemiz(o.ad):'-'}</span><b>${o?tl(o.puan):''}</b><div>${k+1}</div></div>`}).join('')}</div>`;
 // her oyun gunu (acikken ve kapaliyken) calisir
 function gunlukEk(){const e=ek();
  e.yakit=Math.max(35,Math.min(58,e.yakit+(Math.random()-.5)*3));
  e.hava=Math.random()<.5?0:1+Math.floor(Math.random()*(HAVA.length-1));
- e.pay=Math.max(5,e.pay-.5);
+ e.pay=Math.max(5,e.pay-.5);e.yakitGecmis=(e.yakitGecmis||[]).concat(e.yakit).slice(-20);
+ if(e.ihale&&e.ihale.kayip)e.ihale=yeniIhale();
  const i=e.ihale;if(i&&i.kabul){if((s.teslim||0)-i.baz>=i.n){s.kasa+=i.odul;say('📑 İhale tamamlandı: +'+tl(i.odul));ses('odul');e.ihale=yeniIhale()}else if(--i.kalan<=0){say('İhale süresi doldu');e.ihale=yeniIhale()}}
 }
 function seferEtkisi(j,olay){
  const e=ek(),h=HAVA[e.hava];
  const u=sonucTemel(Object.assign({},j,{kaza:(j.kaza||.06)+h[2]+(e.yipr>70?.08:0)}),olay);
  if(j.golge)return u;
- let net=u*h[3]*(1-e.yakit/45*.1)*(e.yipr>70?.85:1)*(1+(e.pay-30)/250)*(1+(e.birlikBonus||0));
- e.yipr=Math.min(100,e.yipr+1.5);e.pay=Math.min(80,e.pay+.6);
+ let net=u*h[3]*(e.yipr>70?.85:1)*(1+(e.pay-30)/250)*(1+(e.birlikBonus||0));
+ if(e.depo>=8)e.depo-=8;else{net-=u*e.yakit/45*.14;e.depo=0}
+ for(const k in e.parca)e.parca[k]=Math.min(100,e.parca[k]+Math.random()*3);e.yipr=yiprOrt();e.pay=Math.min(80,e.pay+.6);
  if(e.hafta!==haftaKodu()){e.hafta=haftaKodu();e.puan=0}
  net=Math.round(net);e.puan+=net;ses('para');return net;
 }
 // ---- tam ekran katman (dondurulmez, klavye rahat calisir) ----
-function katman(baslik,ic){onlineKapat();const d=document.createElement('div');d.id='online';d.innerHTML=`<header><button class="on">${baslik}</button><button id="onkapat" aria-label="Kapat">✕</button></header><div id="onliste">${ic}</div>`;document.body.append(d);$('onkapat').onclick=onlineKapat;return d}
+function katman(baslik,ic){onlineKapat();const d=document.createElement('div');d.id='online';d.className='oyun';d.innerHTML=`<header><button class="on">${baslik}</button><button id="onkapat" aria-label="Kapat">✕</button></header><div id="onliste">${ic}</div>`;document.body.append(d);$('onkapat').onclick=onlineKapat;return d}
 // ---- ogretici ----
 const DERS=[['👋 Hoş geldin','Amacın küçük bir nakliye firmasını büyütmek. Üstte kasan, günlük net kazancın ve oyun günü var. Bir oyun günü 60 saniye sürer.'],['🚚 Sefer gönder','Alttaki Sefer sekmesinden bir yük seç, tırını ve hızını belirle. Teslim edilince para kasaya girer.'],['🗺️ Büyü','Harita sekmesinden yeni iller aç. Emlak ve Yatırımlar sen oynamazken de gelir getirir.'],['⛽ İşini koru','Operasyon ekranından yakıtı, tır yıpranmasını, havayı ve ihaleleri takip et.'],['🎁 Her gün uğra','Görevler ekranında günlük ödül ve görevler var. Ayarlar > Kayıt yedeği ile kodunu almayı unutma.']];
 function ogretici(i=0){const e=ek();katman('📘 Nasıl oynanır?',`<div class="ekkart ders"><h3>${DERS[i][0]}</h3><p>${DERS[i][1]}</p><small>${i+1} / ${DERS.length}</small><button id="ileri">${i<DERS.length-1?'İleri':'Oyuna başla'}</button></div>`);
@@ -1156,7 +1243,7 @@ async function yarisCiz(){
  const l=$('onliste'),d=$('ondurum');if(ek().hafta!==haftaKodu()){ek().hafta=haftaKodu();ek().puan=0}
  await puanYolla();const v=await rpc('haftalik',{p_gecen:false})||[],g=await rpc('haftalik',{p_gecen:true})||[];if(onTur!=='yaris')return;d.textContent=s.hile?'Deneme modu kullanıldığı için yarışta görünmüyorsun.':'';
  const sira=g.findIndex(o=>o.id===KIMLIK.id),onceki=new Date(Date.parse(haftaKodu())-7*864e5).toISOString().slice(0,10),alabilir=sira>-1&&sira<3&&ek().odulHafta!==onceki,ODUL=[[5000000,30],[2500000,15],[1000000,8]];
- l.innerHTML=`<p>Bu haftaki sefer kazancına göre. Pazartesi sıfırlanır.<br>Ödüller: 🥇 5M + 💎30 · 🥈 2,5M + 💎15 · 🥉 1M + 💎8</p>${alabilir?`<button id="haftaodul">Geçen hafta ${sira+1}. oldun: ödülü al</button>`:''}`+(v.map((o,i)=>`<div class="sira ${o.id===KIMLIK.id?'ben':''}"><i>${['🥇','🥈','🥉'][i]||i+1}</i><span><b>${onTemiz(o.ad)}</b></span><em>${tl(o.puan)}</em></div>`).join('')||'<p>Bu hafta henüz puan yok.</p>');
+ l.innerHTML=`<p>Bu haftaki sefer kazancına göre. Pazartesi sıfırlanır.<br>Ödüller: 🥇 5M + 💎30 · 🥈 2,5M + 💎15 · 🥉 1M + 💎8</p>${alabilir?`<button id="haftaodul">Geçen hafta ${sira+1}. oldun: ödülü al</button>`:''}`+kursu(v)+(v.slice(3).map((o,i)=>`<div class="sira ${o.id===KIMLIK.id?'ben':''}"><i>${i+4}</i><span><b>${onTemiz(o.ad)}</b></span><em>${tl(o.puan)}</em></div>`).join('')+(v.length?'':'<p>Bu hafta henüz puan yok.</p>'));
  const b=$('haftaodul');if(b)b.onclick=()=>{ek().odulHafta=onceki;odulVer(...ODUL[sira]);kaydet();b.remove()};
 }
 async function birlikCiz(){
@@ -1164,7 +1251,7 @@ async function birlikCiz(){
  const islem=async(fn,ekv)=>{try{const c=await rpc(fn,Object.assign(kimlikGovde(),ekv));if(c!=='tamam')d.textContent={yok:'Böyle bir birlik yok.',dolu:'Birlik dolu (en fazla 10 üye).',ad:'Birlik adı 3-24 karakter olmalı.'}[c]||'İşlem yapılamadı.';else await birlikCiz()}catch(x){d.textContent='Bağlantı yok ('+x.message+')'}};
  if(!r){l.innerHTML=`<p>Arkadaşlarınla birlik kurun. Her üye için sefer kazancı +%2 artar (en fazla +%10).</p><div class="ekkart"><h3>Birlik kur</h3><input id="bad" maxlength="24" placeholder="Birlik adı"><button id="bkur">Kur</button></div><div class="ekkart"><h3>Birliğe katıl</h3><input id="bkod" maxlength="6" placeholder="6 haneli kod" autocapitalize="characters"><button id="bkatil">Katıl</button></div>`;
   $('bkur').onclick=()=>islem('birlik_kur',{p_ad:$('bad').value});$('bkatil').onclick=()=>islem('birlik_katil',{p_kod:$('bkod').value.trim().toUpperCase()});return}
- l.innerHTML=`<div class="ekkart"><h3>🤝 ${onTemiz(r.ad)}</h3><p class="kod">${onTemiz(r.kod)}</p><small>Bu kodu arkadaşlarına gönder.</small>${satirEk('Sefer bonusu','+%'+Math.round(ek().birlikBonus*100))}${satirEk('Birlik toplam serveti',tl(r.uyeler.reduce((a,u)=>a+(u.servet||0),0)))}</div>`+r.uyeler.map((u,i)=>`<div class="sira"><i>${i+1}</i><span><b>${onTemiz(u.ad)}</b></span><em>${u.servet==null?'-':tl(u.servet)}</em></div>`).join('')+'<button id="bayril">Birlikten ayrıl</button>';
+ l.innerHTML=`<div class="ekkart"><svg class="arma" viewBox="0 0 80 90"><path d="M40 4l34 12v30q0 28-34 40Q6 74 6 46V16z" fill="#1f5a80" stroke="#f5b81f" stroke-width="5"/><text x="40" y="56" text-anchor="middle" font-size="34">🤝</text></svg><h3 class="orta">${onTemiz(r.ad)}</h3><p class="kod">${onTemiz(r.kod)}</p><small>Bu kodu arkadaşlarına gönder.</small>${satirEk('Sefer bonusu','+%'+Math.round(ek().birlikBonus*100))}${satirEk('Birlik toplam serveti',tl(r.uyeler.reduce((a,u)=>a+(u.servet||0),0)))}</div>`+r.uyeler.map((u,i)=>`<div class="sira"><i>${i+1}</i><span><b>${onTemiz(u.ad)}</b></span><em>${u.servet==null?'-':tl(u.servet)}</em></div>`).join('')+'<button id="bayril">Birlikten ayrıl</button>';
  let onay=false;$('bayril').onclick=()=>{if(!onay){onay=true;$('bayril').textContent='Emin misin? Tekrar dokun';return}ek().birlikBonus=0;islem('birlik_ayril',{})};
 }
 function acilis(){const e=ek();if(!e.ogr)return ogretici();if(e.giris!==bugun()){const d=katman('🎁 Günlük ödül',`<div class="ekkart ders"><h3>${seri()}. gün ödülün hazır</h3><p>${tl(50000*seri())}${seri()===7?' + 💎5':''}</p><button id="gal">Ödülü al</button></div>`);$('gal').onclick=()=>{girisAl();onlineKapat();ciz();kaydet()}}}
