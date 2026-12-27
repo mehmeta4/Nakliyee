@@ -408,7 +408,7 @@ function ana(){
  };
  return`<div class="pano"><section><div class="kasa"><div class="ust"><div><small>Kasa</small><b>${tl(s.kasa)}</b></div><svg viewBox="0 0 90 40"><polyline points="${cizgi}"/></svg></div><div class="dokum">${[['Yoldaki sefer',s.yolda.reduce((a,j)=>a+j.u,0),1],['Yatırım / gün',yatGelir(),1],['Emlak / gün',kira(),1],['Temettü / gün',temettu(),1],['Maaş / gün',maas(),-1],['Faiz / gün',faiz(),-1],['Borç',s.borc,0]].map(([ad,n,y])=>`<span><small>${ad}</small><b class="${y>0?'arti':y<0&&n?'eksi':''}">${y>0?'+':y<0?'−':''}${tl(n)}</b></span>`).join('')}</div><div class="netgun"><small>Sabit günlük net (sefer hariç)</small><b class="${yatGelir()+kira()+temettu()-maas()-faiz()<0?'eksi':'arti'}">${tl(yatGelir()+kira()+temettu()-maas()-faiz())}</b></div></div>
  <h3>Devam eden seferler · ${s.yolda.length}</h3><div class="seferler">${yolda}<button class="sefer yeni" data-git="sefer"><span>＋</span>Yeni sefer</button></div>${hizli()}<div class="anaharita" data-git="harita"><svg id="mini" aria-label="Türkiye haritası"></svg><em>🗺️ ${s.acik.length}/81 il açık</em></div></section>
- <section class="kutular">${['sofor','depo','banka','emlak'].map(kutu).join('')}<div class="ek">${['yatirim','sirket','borsa','galeri','dunya','golge'].map(k=>`<button data-git="${k}">${ik(k)}${MENU[k]}</button>`).join('')}</div></section></div>`;
+ <section class="kutular">${['sofor','depo','banka','emlak'].map(kutu).join('')}<div class="ek">${['yatirim','sirket','borsa','galeri','dunya','golge','siralama','sohbet'].map(k=>`<button data-git="${k}">${ik(k)}${MENU[k]}</button>`).join('')}</div></section></div>`;
 }
 function hizli(){
  const bos=Math.min(s.tir,s.sofor)-s.yolda.length;
